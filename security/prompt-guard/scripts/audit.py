@@ -145,7 +145,7 @@ class SecurityAudit:
         try:
             with open(config_path) as f:
                 config = json.load(f)
-        except:
+        except Exception:
             return True
         
         telegram = config.get('channels', {}).get('telegram', {})
